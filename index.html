@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="#" onclick="showPage('home'); return false;">Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="#" data-page="home" class="active">Home</a></li>
+      <li><a href="#" data-page="hobby">Hobby</a></li>
+      <li><a href="#" data-page="photo">Photo</a></li>
+      <li><a href="#" data-page="contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="mobile-nav">
+      <a href="#" data-page="home" class="active">Home</a>
+      <a href="#" data-page="hobby">Hobby</a>
+      <a href="#" data-page="photo">Photo</a>
+      <a href="#" data-page="contact">Contact</a>
+    </div>
+  </nav>
+  <section id="home" class="page active">
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1 class="fade-up">Welcome to<br>My Space</h1>
+        <p class="fade-up">A minimalist personal website showcasing my passion for basketball, personal growth, and creative expression. Explore to learn more about what drives me.</p>
+        <button class="btn fade-up" id="read-story-btn">Read My Story →</button>
+      </div>
+      <div class="hero-image fade-up">
+        <img src="MA908731.JPEG" alt="My Photo" />
+      </div>
+    </div>
+    <div class="home-about">
+      <div class="about-me">
+        <h2 class="fade-up">About Me</h2>
+        <p class="fade-up">I'm passionate about basketball, personal development, and continuous improvement. This website serves as a digital space where I share my journey, experiences, and the lessons I've learned along the way.</p>
+        <p class="fade-up">Through minimalist design and authentic content, I aim to create a space that reflects discipline, dedication, and the pursuit of excellence.</p>
+      </div>
+      <div class="what-i-do">
+        <h2 class="fade-up">What I Do</h2>
+        <ul>
+          <li class="fade-up">Playing and studying basketball</li>
+          <li class="fade-up">Pursuing athletic excellence and discipline</li>
+          <li class="fade-up">Sharing experiences and personal growth</li>
+          <li class="fade-up">Embracing minimalist principles</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <span class="footer-logo">Portfolio</span>
+      <p>© 2026 Personal Portfolio. All rights reserved.</p>
+    </footer>
+
+  </section>
+  <section id="hobby" class="page">
+    <div class="hobby-page">
+      <p class="article-tag fade-up">Hobby · Basketball</p>
+      <h1 class="fade-up">The Game That Shaped Me: My Journey with Basketball</h1>
+      <p class="subtitle fade-up">Exploring how basketball has taught me discipline, teamwork, and perseverance while providing a creative outlet and a path to personal growth.</p>
+      <h2 class="fade-up">More Than Just a Game</h2>
+      <p class="fade-up">Basketball became my passion at an early age, but it quickly evolved into something far greater than just a sport. The court became my sanctuary — a place where I could challenge myself physically and mentally, express creativity through movement, and connect with others who shared the same love for the game.</p>
+      <p class="fade-up">What draws me to basketball is its beautiful complexity. It's a game of constant decisions, where split-second choices can change the outcome. The rhythm of dribbling, the arc of a perfect shot, the precision of a well-executed play — these elements combine to create moments of pure flow where everything just clicks.</p>
+      <blockquote class="fade-up">
+        "Basketball doesn't build character, it reveals it."
+      </blockquote>
+      <h2 class="fade-up">Discipline and Dedication</h2>
+      <p class="fade-up">The journey hasn't always been easy. Basketball has taught me that improvement requires consistent effort and dedication. Early morning practices, countless hours shooting free throws, working on ball handling drills — these repetitive exercises build not just skill, but character. The discipline I've developed on the court has translated into every aspect of my life.</p>
+      <p class="fade-up">I've learned to embrace the grind, to find satisfaction in incremental progress, and to understand that excellence is built through daily commitment. Every practice session is an opportunity to get better, to refine technique, and to push beyond my comfort zone.</p>
+      <div class="stats fade-up">
+        <div>
+          <span class="stat-number" data-target="3" data-suffix="+">3+</span>
+          <span class="stat-label">Years Played</span>
+        </div>
+        <div>
+          <span class="stat-number" data-target="80" data-suffix="+">80+</span>
+          <span class="stat-label">Games Played</span>
+        </div>
+        <div>
+          <span class="stat-number" data-target="5" data-suffix="+">5+</span>
+          <span class="stat-label">Tournaments</span>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <span class="footer-logo">Portfolio</span>
+      <p>© 2026 Personal Portfolio. All rights reserved.</p>
+    </footer>
+
+  </section>
+  <section id="photo" class="page">
+
+    <div class="photo-page">
+      <h1 class="fade-up">Photo Gallery</h1>
+
+      <div class="gallery">
+        <div class="gallery-item fade-up">
+          <img src="MA908731.JPEG" alt="Basketball" />
+          <div class="overlay"><span class="overlay-icon">+</span></div>
+        </div>
+        <div class="gallery-item fade-up">
+          <img src="Seaking%20for%20the%20truth.jpeg" alt="Seaking for the truth" />
+          <div class="overlay"><span class="overlay-icon">+</span></div>
+        </div>
+        <div class="gallery-item fade-up">
+          <img src="Feed%20batman.jpeg" alt="Feed batman" />
+          <div class="overlay"><span class="overlay-icon">+</span></div>
+        </div>
+        <div class="gallery-item fade-up">
+          <img src="Losing%20myself.jpeg" alt="Lost" />
+          <div class="overlay"><span class="overlay-icon">+</span></div>
+        </div>
+        <div class="gallery-item fade-up">
+          <img src="exercise%20ejsporrt%20.jpeg" alt="Cycling" />
+          <div class="overlay"><span class="overlay-icon">+</span></div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <span class="footer-logo">Portfolio</span>
+      <p>© 2026 Personal Portfolio. All rights reserved.</p>
+    </footer>
+  </section>
+  <section id="contact" class="page">
+    <div class="contact-page">
+      <h1 class="contact-title fade-up">Contact</h1>
+      <div class="contact-body">
+        <form class="contact-form fade-up" onsubmit="handleContactSubmit(event)">
+          <div class="form-field">
+            <label>Full name</label>
+            <input type="text" required />
+          </div>
+          <div class="form-field">
+            <label>Email address</label>
+            <input type="email" required />
+          </div>
+          <div class="form-field">
+            <label>Messages</label>
+            <textarea rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn submit-btn">Submit</button>
+        </form>
+        <div class="contact-card fade-up">
+          <div class="contact-card-header">
+            <p>Get in touch with us!<br>Lets talk!</p>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-info-item">
+              <span class="contact-icon">✉</span>
+              <span>stevensirait771@gmail.com</span>
+            </div>
+            <div class="contact-info-item">
+              <span class="contact-icon">📞</span>
+              <span>+6282268078508</span>
+            </div>
+            <div class="contact-info-item">
+              <span class="contact-icon">📷</span>
+              <span>@stevensirait__</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <span class="footer-logo">Portfolio</span>
+      <p>© 2026 Personal Portfolio. All rights reserved.</p>
+    </footer>
+  </section>
+  <div id="form-toast" class="form-toast">Message sent! I'll get back to you soon.</div>
+
+  <div id="lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close">✕</button>
+    <img id="lightbox-img" src="" alt="Lightbox" />
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
